@@ -120,6 +120,18 @@ class FakeCatalogueRepository implements CatalogueRepository {
       Season(number: 1, episodeOrder: 10, premiereDate: DateTime(2011, 4, 17)),
       Season(number: 2, episodeOrder: 10, premiereDate: DateTime(2012, 4, 1)),
     ],
+    431: [
+      Season(number: 1, episodeOrder: 24, premiereDate: DateTime(1994, 9, 22)),
+      Season(number: 2, episodeOrder: 24, premiereDate: DateTime(1995, 9, 22)),
+      Season(number: 3, episodeOrder: 25, premiereDate: DateTime(1996, 9, 22)),
+      Season(number: 4, episodeOrder: 24, premiereDate: DateTime(1997, 9, 22)),
+      Season(number: 5, episodeOrder: 24, premiereDate: DateTime(1998, 9, 22)),
+      Season(number: 6, episodeOrder: 25, premiereDate: DateTime(1999, 9, 22)),
+      Season(number: 7, episodeOrder: 24, premiereDate: DateTime(2000, 9, 22)),
+      Season(number: 8, episodeOrder: 24, premiereDate: DateTime(2001, 9, 22)),
+      Season(number: 9, episodeOrder: 24, premiereDate: DateTime(2002, 9, 22)),
+      Season(number: 10, episodeOrder: 18, premiereDate: DateTime(2003, 9, 22)),
+    ],
   };
 
   @override
