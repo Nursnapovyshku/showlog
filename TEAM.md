@@ -24,7 +24,7 @@ pull request gets a self-review comment before it is merged (see Workflow).
 | Resource | Service | Base URL |
 |---|---|---|
 | Catalogue (read-only) | TVmaze | `https://api.tvmaze.com` |
-| Collection (CRUD) | MockAPI.io | `https://6b1a4f9b9db001fe3a894836.mockapi.io/watchlist` |
+| Collection (CRUD) | MockAPI.io | `https://6b2ac5a1087af5a3abc9be40.mockapi.io/watchlist` |
 
 ## Workflow
 

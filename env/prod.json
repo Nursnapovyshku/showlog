@@ -1,0 +1,6 @@
+{
+  "ENV": "prod",
+  "USE_FAKES": "false",
+  "WATCHLIST_HOST": "6b2ac5a1087af5a3abc9be40.mockapi.io",
+  "WATCHLIST_PATH": ""
+}

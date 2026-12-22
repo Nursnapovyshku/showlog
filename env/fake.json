@@ -1,0 +1,4 @@
+{
+  "ENV": "demo",
+  "USE_FAKES": "true"
+}
