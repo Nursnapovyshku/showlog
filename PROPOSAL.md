@@ -33,7 +33,7 @@ where they stopped.
   - `GET /search/shows?q=` (the API's own search)
   - `GET /shows/{id}?embed=seasons`
 - **Collection — CRUD backend:** MockAPI.io resource `watchlist`
-  (`https://6b1a4f9b9db001fe3a894836.mockapi.io/watchlist`).
+  (`https://6b2ac5a1087af5a3abc9be40.mockapi.io/watchlist`).
 - **Models:**
   - `Show(id, name, genres[], status, premiered?, rating?, imageUrl?, summary?, network?, officialSite?)`.
     Here `network` is a nested object `Network(name, country?)`, and `rating`, `image`, `premiered` and `network` are nullable.
